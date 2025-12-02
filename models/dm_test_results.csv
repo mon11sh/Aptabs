@@ -1,0 +1,7 @@
+Model1,Model2,DM_Stat,P_Value,Superior
+randomforest,xgboost,-1.2248563219266921,0.22062935975092568,xgboost
+randomforest,gradientboosting,-5.862194206517114,4.5679031668299785e-09,gradientboosting
+randomforest,ridge,-2.782976320202407,0.005386273718177348,ridge
+xgboost,gradientboosting,-1.7721754847499154,0.07636543174593013,gradientboosting
+xgboost,ridge,-2.2376825264551305,0.025241765534829597,ridge
+gradientboosting,ridge,-1.884549055033686,0.05949074593456127,ridge
